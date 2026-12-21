@@ -1,0 +1,6 @@
+{
+  "name": "เก็บตังค์ - แดชบอร์ดรายรับ-รายจ่าย",
+  "description": "แอปพลิเคชันบันทึกรายรับ-รายจ่าย พร้อมสรุปภาพรวมการเงิน งบประมาณ และการวิเคราะห์แบบแดชบอร์ดที่ทันสมัย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
